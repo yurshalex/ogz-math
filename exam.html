@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Экзамен | ОГЭ Математика</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .exam-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 40px 0;
+        }
+        .exam-card {
+            background: white;
+            border-radius: 20px;
+            padding: 25px;
+            text-align: center;
+            transition: transform 0.2s, box-shadow 0.2s;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            text-decoration: none;
+            color: #1a1a2e;
+            display: block;
+        }
+        .exam-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+        }
+        .exam-icon {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+        .exam-card h3 {
+            margin: 10px 0;
+            color: #e94560;
+        }
+        .exam-card p {
+            color: #666;
+            font-size: 14px;
+        }
+        .badge {
+            display: inline-block;
+            background: #ff9800;
+            color: white;
+            font-size: 11px;
+            padding: 3px 12px;
+            border-radius: 20px;
+            margin-top: 10px;
+        }
+        .info-box {
+            background: #e8f4f8;
+            border-radius: 16px;
+            padding: 20px;
+            text-align: center;
+            margin: 30px 0;
+        }
+        .warning-note {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 12px 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>📐 ОГЭ Математика</h1>
+            <nav>
+                <a href="index.html">Главная</a>
+                <a href="theory.html">Теория</a>
+                <a href="trainer.html">Тренажер</a>
+                <a href="exam.html" class="active">Экзамен</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2>📝 Полная симуляция экзамена</h2>
+        <p style="text-align: center; margin-bottom: 20px;">Пройти ОГЭ в формате реального экзамена с таймером и автопроверкой</p>
+
+        <div class="exam-grid">
+            <a href="https://math-oge.sdamgia.ru/test" target="_blank" rel="noopener noreferrer" class="exam-card">
+                <div class="exam-icon">⏱️</div>
+                <h3>Решу ОГЭ → Пройти вариант</h3>
+                <p>Таймер 235 минут, автопроверка, шкала баллов → оценка</p>
+                <span class="badge">⭐ Рекомендуем начать здесь</span>
+            </a>
+
+            <a href="https://3.shkolkovo.online/catalogs/design-variant/31" target="_blank" rel="noopener noreferrer" class="exam-card">
+                <div class="exam-icon">🎯</div>
+                <h3>Школково → Варианты ОГЭ</h3>
+                <p>Экзаменационные варианты с разбором и проверкой</p>
+            </a>
+
+            <a href="https://neznaika.info/oge/math_9/test/" target="_blank" rel="noopener noreferrer" class="exam-card">
+                <div class="exam-icon">📝</div>
+                <h3>Незнайка → Полный тест</h3>
+                <p>Симуляция ОГЭ с проверкой и пояснениями</p>
+            </a>
+        </div>
+
+        <div class="info-box">
+            <strong>💡 Как проходит экзамен на этих сайтах:</strong><br>
+            • Устанавливается таймер (как на настоящем ОГЭ — 3 часа 55 минут)<br>
+            • Вы решаете задания по порядку<br>
+            • После завершения сайт проверяет ответы и выставляет оценку<br>
+            • Можно посмотреть разбор ошибок
+        </div>
+
+        <div class="warning-note">
+            📌 Чтобы результат был максимально реалистичным, выделите себе непрерывные 235 минут и решайте вариант без остановок.
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Подготовка к ОГЭ по математике | Симуляция экзамена на лучших ресурсах</p>
+        </div>
+    </footer>
+</body>
+</html>

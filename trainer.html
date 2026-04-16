@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тренажер | ОГЭ Математика</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .resources-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin: 40px 0;
+        }
+        .resource-card {
+            background: white;
+            border-radius: 20px;
+            padding: 25px;
+            text-align: center;
+            transition: transform 0.2s, box-shadow 0.2s;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            text-decoration: none;
+            color: #1a1a2e;
+            display: block;
+        }
+        .resource-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+        }
+        .resource-icon {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+        .resource-card h3 {
+            margin: 10px 0;
+            color: #e94560;
+        }
+        .resource-card p {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.4;
+        }
+        .badge {
+            display: inline-block;
+            background: #28a745;
+            color: white;
+            font-size: 11px;
+            padding: 3px 10px;
+            border-radius: 20px;
+            margin-top: 10px;
+        }
+        .info-box {
+            background: #e8f4f8;
+            border-radius: 16px;
+            padding: 20px;
+            text-align: center;
+            margin: 30px 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>📐 ОГЭ Математика</h1>
+            <nav>
+                <a href="index.html">Главная</a>
+                <a href="theory.html">Теория</a>
+                <a href="trainer.html" class="active">Тренажер</a>
+                <a href="exam.html">Экзамен</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2>⚡ Тренажёры и тесты онлайн</h2>
+        <p style="text-align: center; margin-bottom: 20px;">Выберите ресурс для решения заданий ОГЭ по математике</p>
+
+        <div class="resources-grid">
+            <a href="https://3.shkolkovo.online/catalogs/design-variant/31" target="_blank" rel="noopener noreferrer" class="resource-card">
+                <div class="resource-icon">🎯</div>
+                <h3>Школково</h3>
+                <p>Варианты ОГЭ, разборы, теория</p>
+            </a>
+
+            <a href="https://math-oge.sdamgia.ru/" target="_blank" rel="noopener noreferrer" class="resource-card">
+                <div class="resource-icon">✅</div>
+                <h3>Решу ОГЭ</h3>
+                <p>Тысячи заданий, генератор вариантов</p>
+                <span class="badge">Самый популярный</span>
+            </a>
+
+            <a href="https://fipi.ru/oge/otkrytyy-bank-zadaniy-oge" target="_blank" rel="noopener noreferrer" class="resource-card">
+                <div class="resource-icon">🏛️</div>
+                <h3>ФИПИ</h3>
+                <p>Официальный банк заданий — реальные прототипы</p>
+            </a>
+        </div>
+
+        <div class="info-box">
+            <strong>💡 Как пользоваться:</strong><br>
+            Нажмите на карточку — откроется сайт с заданиями в новой вкладке.<br>
+            Все ресурсы бесплатные (или имеют бесплатный доступ).
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Тренажер ОГЭ по математике | Ссылки на лучшие ресурсы для подготовки</p>
+        </div>
+    </footer>
+</body>
+</html>

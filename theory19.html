@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Задание 19 | Геометрия ОГЭ</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+    <style>
+        .theory19-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .theory19-container .statement {
+            background: #f8f9fa;
+            padding: 12px 18px;
+            margin: 10px 0;
+            border-radius: 10px;
+            border-left: 4px solid #e94560;
+            font-size: 0.95em;
+        }
+        .theory19-container .statement-number {
+            display: inline-block;
+            background: #e94560;
+            color: white;
+            border-radius: 20px;
+            padding: 2px 10px;
+            font-size: 0.8em;
+            margin-right: 12px;
+        }
+        .section-title {
+            background: #1a1a2e;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 10px;
+            margin: 25px 0 15px 0;
+            font-size: 1.3em;
+        }
+        .search-box {
+            position: sticky;
+            top: 80px;
+            background: white;
+            padding: 15px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            z-index: 10;
+        }
+        .search-box input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+        .back-link {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: #e94560;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .back-link:hover {
+            text-decoration: underline;
+        }
+        .formula-highlight {
+            background: #d1ecf1;
+            padding: 5px 10px;
+            border-radius: 6px;
+            font-family: monospace;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>📐 ОГЭ Математика</h1>
+            <nav>
+                <a href="index.html">Главная</a>
+                <a href="theory.html">Теория</a>
+                <a href="trainer.html">Тренажер</a>
+                <a href="exam.html">Экзамен</a>
+                <a href="stats.html">Статистика</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container theory19-container">
+        <a href="theory.html#task19" class="back-link">← Назад к теории по заданиям</a>
+        
+        <h2>📌 Задание №19 — Анализ геометрических утверждений</h2>
+        <p style="margin-bottom: 20px;">Ниже приведены <strong>100+ утверждений</strong> по геометрии, которые могут встретиться в задании 19. 
+        Нужно уметь определять, какие из них верные, а какие — нет.</p>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="🔍 Поиск по теории (например, «медиана», «окружность», «параллелограмм»)..." onkeyup="searchTheory()">
+        </div>
+
+        <div id="theoryList">
+            <!-- Углы -->
+            <div class="section-title">📐 Углы</div>
+            <div class="statement"><span class="statement-number">1</span> Угол называется <strong>развёрнутым</strong>, если обе его стороны лежат на одной прямой. (Развёрнутый угол равен 180°). <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">2</span> Две геометрические фигуры называются <strong>равными</strong>, если их можно совместить наложением. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">3</span> <strong>Биссектриса угла</strong> — это луч, исходящий из вершины угла и делящий его на два равных угла. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">4</span> Угол называется <strong>прямым</strong>, если он равен 90°. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">5</span> Угол называется <strong>острым</strong>, если он меньше 90°. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">6</span> Угол называется <strong>тупым</strong>, если он больше 90°, но меньше 180°. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">7</span> Два угла, у которых одна сторона общая, а две другие являются продолжениями одна другой, называются <strong>смежными</strong>. Сумма смежных углов равна 180°. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">8</span> Два угла называются <strong>вертикальными</strong>, если стороны одного угла являются продолжениями сторон другого. Вертикальные углы равны. <span class="formula-highlight">✓ верно</span></div>
+
+            <!-- Треугольники -->
+            <div class="section-title">🔺 Треугольники</div>
+            <div class="statement"><span class="statement-number">9</span> <strong>Медианой</strong> треугольника называется отрезок, соединяющий вершину треугольника с серединой противоположной стороны. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">10</span> <strong>Высотой</strong> треугольника называется перпендикуляр, проведённый из вершины треугольника к прямой, содержащей противоположную сторону. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">11</span> Треугольник называется <strong>равнобедренным</strong>, если две его стороны равны. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">12</span> Треугольник называется <strong>равносторонним</strong>, если все его стороны равны. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">13</span> В равнобедренном треугольнике углы при основании равны. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">14</span> В равнобедренном треугольнике биссектриса, проведённая к основанию, является медианой и высотой. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">15</span> <strong>Первый признак равенства треугольников:</strong> Если две стороны и угол между ними одного треугольника соответственно равны двум сторонам и углу между ними другого треугольника, то такие треугольники равны. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">16</span> <strong>Второй признак равенства треугольников:</strong> Если сторона и два прилежащих к ней угла одного треугольника соответственно равны стороне и двум прилежащим к ней углам другого треугольника, то такие треугольники равны. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">17</span> <strong>Третий признак равенства треугольников:</strong> Если три стороны одного треугольника соответственно равны трём сторонам другого треугольника, то такие треугольники равны. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">28</span> Сумма углов треугольника равна 180°. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">29</span> <strong>Внешним углом</strong> треугольника называется угол, смежный с каким-нибудь углом этого треугольника. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">30</span> Если все три угла треугольника острые, то треугольник называется <strong>остроугольным</strong>. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">31</span> Если один из углов треугольника тупой, то треугольник называется <strong>тупоугольным</strong>. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">32</span> Если один из углов треугольника прямой, то треугольник называется <strong>прямоугольным</strong>. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">33</span> Сторона прямоугольного треугольника, лежащая против прямого угла, называется <strong>гипотенузой</strong>, а две другие — <strong>катетами</strong>. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">34</span> В треугольнике против большей стороны лежит больший угол, и обратно, против большего угла лежит большая сторона. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">35</span> В прямоугольном треугольнике гипотенуза больше катета. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">36</span> <strong>Неравенство треугольника:</strong> Каждая сторона треугольника меньше суммы двух других сторон. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">37</span> Сумма двух острых углов прямоугольного треугольника равна 90°. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">38</span> Катет прямоугольного треугольника, лежащий против угла в 30°, равен половине гипотенузы. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">39</span> В прямоугольном треугольнике медиана, проведённая из прямого угла, равна половине гипотенузы. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">40</span> <strong>Признаки равенства прямоугольных треугольников:</strong> по двум катетам; по катету и острому углу; по гипотенузе и острому углу; по гипотенузе и катету. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">65</span> <strong>Теорема Пифагора:</strong> В прямоугольном треугольнике квадрат гипотенузы равен сумме квадратов катетов. \(c^2 = a^2 + b^2\) <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">66</span> Треугольник со сторонами 3, 4, 5 называют <strong>египетским треугольником</strong>. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">67</span> <strong>Формула Герона:</strong> Площадь треугольника со сторонами a, b, c выражается формулой \(S = \sqrt{p(p-a)(p-b)(p-c)}\), где \(p = \frac{a+b+c}{2}\) — полупериметр. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">68</span> Два треугольника называются <strong>подобными</strong>, если их углы соответственно равны и стороны одного треугольника пропорциональны сходственным сторонам другого. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">69</span> Число k, равное отношению сходственных сторон подобных треугольников, называется <strong>коэффициентом подобия</strong>. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">70</span> Отношение площадей двух подобных треугольников равно квадрату коэффициента подобия. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">71</span> <strong>Первый признак подобия треугольников:</strong> Если два угла одного треугольника соответственно равны двум углам другого, то такие треугольники подобны. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">72</span> <strong>Второй признак подобия треугольников:</strong> Если две стороны одного треугольника пропорциональны двум сторонам другого и углы между этими сторонами равны, то такие треугольники подобны. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">73</span> <strong>Третий признак подобия треугольников:</strong> Если три стороны одного треугольника пропорциональны трём сторонам другого, то такие треугольники подобны. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">74</span> <strong>Средняя линия треугольника</strong> — это отрезок, соединяющий середины двух его сторон. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">75</span> Средняя линия треугольника параллельна одной из его сторон и равна половине этой стороны. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">76</span> Медианы треугольника пересекаются в одной точке, которая делит каждую медиану в отношении 2:1, считая от вершины. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">77</span> Высота прямоугольного треугольника, проведённая из вершины прямого угла, разделяет треугольник на два подобных прямоугольных треугольника, каждый из которых подобен данному. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">78</span> Высота прямоугольного треугольника, проведённая из вершины прямого угла, есть среднее пропорциональное для отрезков, на которые делится гипотенуза этой высотой. \(h^2 = a_c \cdot b_c\) <span class="formula-highlight">✓ верно</span></div>
+
+            <!-- Параллельные прямые -->
+            <div class="section-title">📏 Параллельные прямые</div>
+            <div class="statement"><span class="statement-number">23</span> Две прямые на плоскости называются <strong>параллельными</strong>, если они не пересекаются. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">24</span> При пересечении двух прямых секущей образуется восемь углов: <strong>накрест лежащие</strong>, <strong>односторонние</strong> и <strong>соответственные</strong>. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">25</span> Если две параллельные прямые пересечены секущей, то накрест лежащие углы равны. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">26</span> Если две параллельные прямые пересечены секущей, то соответственные углы равны. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">27</span> Если две параллельные прямые пересечены секущей, то сумма односторонних углов равна 180°. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">51</span> <strong>Теорема Фалеса:</strong> Если на одной из двух прямых отложить последовательно несколько равных отрезков и через их концы провести параллельные прямые, пересекающие вторую прямую, то они отсекут на второй прямой равные между собой отрезки. <span class="formula-highlight">✓ верно</span></div>
+
+            <!-- Четырёхугольники -->
+            <div class="section-title">🔲 Четырёхугольники</div>
+            <div class="statement"><span class="statement-number">42</span> Сумма длин всех сторон многоугольника называется <strong>периметром</strong>. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">43</span> Сумма углов выпуклого n-угольника равна \((n-2) \cdot 180^\circ\). <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">44</span> <strong>Четырёхугольник</strong> — это многоугольник, у которого четыре вершины и четыре стороны. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">45</span> Сумма углов выпуклого четырёхугольника равна 360°. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">46</span> <strong>Параллелограммом</strong> называется четырёхугольник, у которого противоположные стороны попарно параллельны. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">47</span> В параллелограмме противоположные стороны равны и противоположные углы равны. Диагонали параллелограмма точкой пересечения делятся пополам. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">48</span> <strong>Трапецией</strong> называется четырёхугольник, у которого две стороны параллельны, а две другие не параллельны. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">49</span> Трапеция называется <strong>равнобедренной</strong>, если её боковые стороны равны. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">50</span> Трапеция называется <strong>прямоугольной</strong>, если один из её углов прямой. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">52</span> <strong>Прямоугольником</strong> называется параллелограмм, у которого все углы прямые. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">53</span> Диагонали прямоугольника равны. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">54</span> <strong>Ромбом</strong> называется параллелограмм, у которого все стороны равны. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">55</span> Диагонали ромба взаимно перпендикулярны и делят его углы пополам. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">56</span> <strong>Квадратом</strong> называется прямоугольник, у которого все стороны равны. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">57</span> Все углы квадрата прямые. Диагонали квадрата равны, взаимно перпендикулярны, точкой пересечения делятся пополам и делят углы квадрата пополам. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">79</span> <strong>Средняя линия трапеции</strong> — это отрезок, соединяющий середины её боковых сторон. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">80</span> Средняя линия трапеции параллельна основаниям и равна их полусумме. <span class="formula-highlight">✓ верно</span></div>
+
+            <!-- Площади -->
+            <div class="section-title">📐 Площади фигур</div>
+            <div class="statement"><span class="statement-number">58</span> Площадь квадрата равна квадрату его стороны: \(S = a^2\). <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">59</span> Площадь прямоугольника равна произведению его смежных сторон: \(S = ab\). <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">60</span> Площадь параллелограмма равна произведению его основания на высоту: \(S = ah\). <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">61</span> Площадь треугольника равна половине произведения его основания на высоту: \(S = \frac{1}{2}ah\). <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">62</span> Площадь прямоугольного треугольника равна половине произведения его катетов: \(S = \frac{1}{2}ab\). <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">63</span> Площадь трапеции равна произведению полусуммы её оснований на высоту: \(S = \frac{a+b}{2} \cdot h\). <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">64</span> Площадь ромба равна половине произведения его диагоналей: \(S = \frac{1}{2}d_1 d_2\). <span class="formula-highlight">✓ верно</span></div>
+
+            <!-- Окружность -->
+            <div class="section-title">⚪ Окружность</div>
+            <div class="statement"><span class="statement-number">18</span> <strong>Окружностью</strong> называется геометрическая фигура, состоящая из всех точек, расположенных на заданном расстоянии от данной точки. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">19</span> <strong>Радиус</strong> — отрезок, соединяющий центр окружности с какой-либо её точкой. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">20</span> Отрезок, соединяющий две точки окружности, называется её <strong>хордой</strong>. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">21</span> Хорда, проходящая через центр окружности, называется <strong>диаметром</strong>. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">22</span> <strong>Круг</strong> — это часть плоскости, ограниченная окружностью. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">85</span> Прямая, имеющая с окружностью только одну общую точку, называется <strong>касательной</strong>. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">86</span> Касательная к окружности перпендикулярна к радиусу, проведённому в точку касания. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">87</span> Отрезки касательных к окружности, проведённые из одной точки, равны и составляют равные углы с прямой, проходящей через эту точку и центр окружности. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">88</span> Дуга называется <strong>полуокружностью</strong>, если отрезок, соединяющий её концы, является диаметром. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">89</span> Угол с вершиной в центре окружности называется <strong>центральным углом</strong>. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">90</span> Центральный угол измеряется дугой, на которую он опирается. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">91</span> Угол, вершина которого лежит на окружности, а стороны пересекают окружность, называется <strong>вписанным углом</strong>. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">92</span> Вписанный угол измеряется половиной дуги, на которую он опирается. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">93</span> Вписанные углы, опирающиеся на одну и ту же дугу, равны. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">94</span> Вписанный угол, опирающийся на диаметр, — прямой (90°). <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">95</span> Если две хорды окружности пересекаются, то произведение отрезков одной хорды равно произведению отрезков другой хорды. <span class="formula-highlight">✓ верно</span></div>
+
+            <!-- Вписанные и описанные фигуры -->
+            <div class="section-title">📌 Вписанные и описанные фигуры</div>
+            <div class="statement"><span class="statement-number">96</span> Четыре точки: точка пересечения медиан, точка пересечения биссектрис, точка пересечения серединных перпендикуляров и точка пересечения высот называются <strong>замечательными точками треугольника</strong>. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">97</span> В любой треугольник можно вписать окружность. Около любого треугольника можно описать окружность. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">98</span> Не во всякий четырёхугольник можно вписать окружность. Около четырёхугольника не всегда можно описать окружность. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">99</span> В любом <strong>описанном</strong> четырёхугольнике суммы противоположных сторон равны. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">100</span> В любом <strong>вписанном</strong> четырёхугольнике сумма противоположных углов равна 180°. <span class="formula-highlight">✓ верно</span></div>
+
+            <!-- Тригонометрия -->
+            <div class="section-title">📐 Тригонометрия (для прямоугольного треугольника)</div>
+            <div class="statement"><span class="statement-number">81</span> <strong>Синусом</strong> острого угла прямоугольного треугольника называется отношение противолежащего катета к гипотенузе. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">82</span> <strong>Косинусом</strong> острого угла прямоугольного треугольника называется отношение прилежащего катета к гипотенузе. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">83</span> <strong>Тангенсом</strong> острого угла прямоугольного треугольника называется отношение противолежащего катета к прилежащему. <span class="formula-highlight">✓ верно</span></div>
+            <div class="statement"><span class="statement-number">84</span> \(\sin^2 A + \cos^2 A = 1\) — основное тригонометрическое тождество. <span class="formula-highlight">✓ верно</span></div>
+
+            <!-- Расстояния -->
+            <div class="section-title">📍 Расстояния</div>
+            <div class="statement"><span class="statement-number">41</span> <strong>Расстоянием от точки до прямой</strong> называется длина перпендикуляра, проведённого из этой точки к прямой. <span class="formula-highlight">✓ верно</span></div>
+        </div>
+
+        <div class="warning" style="text-align: center; margin-top: 30px;">
+            💡 Все утверждения выше являются <strong>верными</strong> и могут встретиться в задании №19.<br>
+            На экзамене нужно выбрать <strong>верные</strong> из предложенных. Учите теорию и тренируйтесь!
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Тренажер ОГЭ по математике | Теория для задания 19 (геометрия)</p>
+        </div>
+    </footer>
+
+    <script>
+        function searchTheory() {
+            const input = document.getElementById('searchInput');
+            const filter = input.value.toLowerCase();
+            const statements = document.querySelectorAll('.statement');
+            
+            statements.forEach(statement => {
+                const text = statement.textContent.toLowerCase();
+                if (text.includes(filter)) {
+                    statement.style.display = 'block';
+                } else {
+                    statement.style.display = 'none';
+                }
+            });
+        }
+    </script>
+</body>
+</html>

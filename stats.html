@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Статистика | ОГЭ Математика</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>📐 ОГЭ Математика</h1>
+            <nav>
+                <a href="index.html">Главная</a>
+                <a href="theory.html">Теория</a>
+                <a href="trainer.html">Тренажер</a>
+                <a href="exam.html">Экзамен</a>
+                <a href="stats.html" class="active">Статистика</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2>📊 Ваша статистика</h2>
+        
+        <div class="stats-container">
+            <div class="stats-card">
+                <h3>Общий прогресс</h3>
+                <p>Решено заданий: <span id="statTotalSolved">0</span></p>
+                <p>Правильных ответов: <span id="statTotalCorrect">0</span></p>
+                <p>Точность: <span id="statAccuracy">0</span>%</p>
+                <progress id="statProgressBar" value="0" max="100"></progress>
+            </div>
+
+            <div class="stats-card">
+                <h3>Детали по темам</h3>
+                <div id="topicStats"></div>
+            </div>
+
+            <button id="resetStatsBtn" class="btn btn-danger">Сбросить всю статистику</button>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Тренажер ОГЭ по математике</p>
+        </div>
+    </footer>
+
+    <script src="js/questions.js"></script>
+    <script src="js/stats.js"></script>
+</body>
+</html>

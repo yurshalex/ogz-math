@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Теория | ОГЭ Математика</title>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .theory-container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .task-section {
+            background: white;
+            border-radius: 20px;
+            margin: 30px 0;
+            padding: 25px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        .task-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px 20px;
+            border-radius: 12px;
+            margin: -25px -25px 20px -25px;
+            font-size: 1.4em;
+            font-weight: bold;
+        }
+        .formula {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 12px;
+            margin: 15px 0;
+            font-family: 'Courier New', monospace;
+            font-size: 1.1em;
+            overflow-x: auto;
+            border-left: 4px solid #e94560;
+        }
+        .example-box {
+            background: #e8f4f8;
+            padding: 12px;
+            border-radius: 10px;
+            margin: 10px 0;
+        }
+        .rule-list {
+            margin: 15px 0;
+            padding-left: 25px;
+        }
+        .rule-list li {
+            margin: 8px 0;
+        }
+        .warning {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 12px;
+            margin: 15px 0;
+            border-radius: 8px;
+        }
+        .theorem {
+            background: #d1ecf1;
+            border-left: 4px solid #17a2b8;
+            padding: 12px;
+            margin: 15px 0;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>📐 ОГЭ Математика</h1>
+            <nav>
+                <a href="index.html">Главная</a>
+                <a href="theory.html" class="active">Теория</a>
+                <a href="trainer.html">Тренажер</a>
+                <a href="exam.html">Экзамен</a>
+                <a href="stats.html">Статистика</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container theory-container">
+        <h2>📖 Теория по заданиям ОГЭ</h2>
+        <!-- <p style="text-align: center; margin-bottom: 30px;">Выберите номер задания, чтобы повторить теорию</p> -->
+
+        <!-- ==================== ЗАДАНИЕ 6 ==================== -->
+        <div class="task-section" id="task6">
+            <div class="task-header">📌 Задание №6 — Действия с дробями и числами</div>
+            
+            <h3>Обыкновенные дроби</h3>
+            <div class="formula">
+                <strong>Сложение/вычитание с одинаковыми знаменателями:</strong><br>
+                \(\frac{a}{b} + \frac{c}{b} = \frac{a+c}{b}\) &nbsp;&nbsp;&nbsp; \(\frac{a}{b} - \frac{c}{b} = \frac{a-c}{b}\)
+            </div>
+            <div class="formula">
+                <strong>С разными знаменателями:</strong><br>
+                \(\frac{a}{b} + \frac{c}{d} = \frac{ad+bc}{bd}\) &nbsp;&nbsp;&nbsp; \(\frac{a}{b} - \frac{c}{d} = \frac{ad-bc}{bd}\)
+            </div>
+            <div class="formula">
+                <strong>Умножение:</strong> \(\frac{a}{b} \cdot \frac{c}{d} = \frac{ac}{bd}\)<br>
+                <strong>Деление:</strong> \(\frac{a}{b} : \frac{c}{d} = \frac{a}{b} \cdot \frac{d}{c} = \frac{ad}{bc}\)
+            </div>
+
+            <h3>Десятичные дроби</h3>
+            <div class="rule-list">
+                <li><strong>Сложение/вычитание:</strong> запятая под запятой, уравнять знаки после запятой</li>
+                <li><strong>Умножение:</strong> не обращая внимания на запятую, затем отделить справа столько знаков, сколько их в обоих множителях вместе</li>
+                <li><strong>Деление на натуральное число:</strong> делим, не обращая внимания на запятую, ставим запятую после деления целой части</li>
+                <li><strong>Умножение на 0,1; 0,01; 0,001:</strong> перенести запятую влево на столько цифр, сколько нулей</li>
+                <li><strong>Деление на 0,1; 0,01; 0,001:</strong> перенести запятую вправо</li>
+            </div>
+
+            <h3>Отрицательные числа</h3>
+            <div class="formula">
+                \(-a + (-b) = -(a+b)\)<br>
+                \(-a + b = b-a\) (если \(b > a\))<br>
+                \((-) \cdot (-) = +\) &nbsp;&nbsp; \((-) \cdot (+) = -\)
+            </div>
+            <div class="example-box">
+                <strong>Пример:</strong> \(-8 + (-13) = -21\), \(-5 + 8 = 3\)
+            </div>
+        </div>
+
+        <!-- ==================== ЗАДАНИЕ 7 ==================== -->
+        <div class="task-section" id="task7">
+            <div class="task-header">📌 Задание №7 — Сравнение чисел</div>
+            
+            <div class="rule-list">
+                <li>Из двух чисел больше то, которое на координатной прямой лежит <strong>правее</strong></li>
+                <li>Из двух отрицательных чисел больше то, у которого <strong>модуль меньше</strong> (ближе к нулю)</li>
+                <li>Любое положительное число <strong>больше</strong> любого отрицательного</li>
+                <li>Чтобы сравнить десятичные дроби — уравнять знаки после запятой и сравнивать по разрядам</li>
+            </div>
+            <div class="example-box">
+                <strong>Пример:</strong> Сравните \(\frac{33}{7}\), \(\frac{37}{7}\), \(\frac{41}{7}\), \(\frac{43}{7}\).<br>
+                Выделяем целую часть: \(4\frac{5}{7}\), \(5\frac{2}{7}\), \(5\frac{6}{7}\), \(6\frac{1}{7}\) → порядок ясен.
+            </div>
+        </div>
+
+        <!-- ==================== ЗАДАНИЕ 8 ==================== -->
+        <div class="task-section" id="task8">
+            <div class="task-header">📌 Задание №8 — Степени и корни</div>
+            
+            <div class="formula">
+                <strong>Свойства степеней:</strong><br>
+                \(a^0 = 1\)<br>
+                \(a^n \cdot a^m = a^{n+m}\)<br>
+                \(a^n : a^m = a^{n-m}\)<br>
+                \((a^n)^m = a^{n \cdot m}\)<br>
+                \(a^{-n} = \frac{1}{a^n}\)<br>
+                \((ab)^n = a^n b^n\)<br>
+                \((\frac{a}{b})^n = \frac{a^n}{b^n}\)
+            </div>
+            <div class="formula">
+                <strong>Свойства квадратного корня:</strong><br>
+                \(\sqrt{a^2} = |a|\)<br>
+                \((\sqrt{a})^2 = a\)<br>
+                \(\sqrt{ab} = \sqrt{a} \cdot \sqrt{b}\)<br>
+                \(\sqrt{\frac{a}{b}} = \frac{\sqrt{a}}{\sqrt{b}}\)
+            </div>
+        </div>
+
+        <!-- ==================== ЗАДАНИЕ 9 ==================== -->
+        <div class="task-section" id="task9">
+            <div class="task-header">📌 Задание №9 — Уравнения</div>
+            
+            <h3>Линейные уравнения</h3>
+            <div class="rule-list">
+                <li>Можно прибавить/вычесть одно и то же число из обеих частей</li>
+                <li>Можно перенести слагаемое из одной части в другую, меняя знак</li>
+                <li>Можно умножить/разделить обе части на одно и то же (не равное нулю) число</li>
+            </div>
+
+            <h3>Квадратные уравнения</h3>
+            <div class="formula">
+                \(ax^2 + bx + c = 0\)<br>
+                Дискриминант: \(D = b^2 - 4ac\)<br>
+                Если \(D > 0\): \(x = \frac{-b \pm \sqrt{D}}{2a}\)<br>
+                Если \(D = 0\): \(x = \frac{-b}{2a}\)<br>
+                Если \(D < 0\): корней нет
+            </div>
+            <div class="example-box">
+                <strong>Пример:</strong> \(x^2 - 5x + 6 = 0\) → \(D = 25 - 24 = 1\) → \(x = \frac{5 \pm 1}{2}\) → \(x_1 = 3, x_2 = 2\)
+            </div>
+        </div>
+
+        <!-- ==================== ЗАДАНИЕ 10 ==================== -->
+        <div class="task-section" id="task10">
+            <div class="task-header">📌 Задание №10 — Вероятность</div>
+            
+            <div class="formula">
+                \(P = \frac{\text{количество благоприятных исходов}}{\text{количество всех исходов}}\)
+            </div>
+            <div class="warning">
+                ⚠️ Вероятность всегда от 0 до 1. Ответ — десятичная дробь (например, 0,75).
+            </div>
+            <div class="formula">
+                Для несовместимых событий: \(P(A \text{ или } B) = P(A) + P(B)\)<br>
+                Противоположные события: \(P(A) + P(B) = 1\)
+            </div>
+            <div class="example-box">
+                <strong>Пример:</strong> Из 4 бутылок (1 с газом, 3 без) вероятность взять негазированную = \(3/4 = 0,75\).
+            </div>
+        </div>
+
+        <!-- ==================== ЗАДАНИЕ 11 ==================== -->
+        <div class="task-section" id="task11">
+            <div class="task-header">📌 Задание №11 — Графики функций</div>
+            
+            <div class="formula">
+                <strong>Линейная:</strong> \(y = kx + b\) — прямая<br>
+                \(k\) — крутизна, \(b\) — пересечение с осью Oy
+            </div>
+            <div class="formula">
+                <strong>Обратная пропорциональность:</strong> \(y = \frac{k}{x}\) — гипербола<br>
+                \(k > 0\) → I и III четверти, \(k < 0\) → II и IV четверти
+            </div>
+            <div class="formula">
+                <strong>Квадратичная:</strong> \(y = ax^2 + bx + c\) — парабола<br>
+                \(c\) — пересечение с осью Oy
+            </div>
+            <div class="formula">
+                <strong>Корень:</strong> \(y = k\sqrt{x}\) — «опрокинутая» парабола
+            </div>
+        </div>
+
+        <!-- ==================== ЗАДАНИЕ 12 ==================== -->
+        <div class="task-section" id="task12">
+            <div class="task-header">📌 Задание №12 — Формулы</div>
+            
+            <div class="rule-list">
+                <li>Внимательно посмотреть на формулу</li>
+                <li>Понять, какие величины известны</li>
+                <li>Выразить неизвестную величину</li>
+                <li>Подставить числа и вычислить</li>
+            </div>
+            <div class="example-box">
+                <strong>Пример:</strong> \(P = I^2 R\), \(P = 224\), \(I = 4\) → \(R = P / I^2 = 224 / 16 = 14\)
+            </div>
+            <div class="example-box">
+                <strong>Пример 2:</strong> \(T = 2\sqrt{l}\), \(T = 3\) → возводим в квадрат: \(T^2 = 4l\) → \(l = T^2/4 = 9/4 = 2,25\)
+            </div>
+        </div>
+
+        <!-- ==================== ЗАДАНИЕ 13 ==================== -->
+        <div class="task-section" id="task13">
+            <div class="task-header">📌 Задание №13 — Неравенства</div>
+            
+            <div class="formula">
+                \(ax^2 + bx + c > 0\) (или <, ≤, ≥)
+            </div>
+            <div class="rule-list">
+                <li>Найти корни \(ax^2 + bx + c = 0\)</li>
+                <li>Нарисовать числовую прямую, отметить корни</li>
+                <li>Определить знаки на интервалах</li>
+                <li>Выбрать нужные промежутки</li>
+            </div>
+            <div class="warning">
+                💡 Если неравенство строгое (> или <) — точки выколотые. Если нестрогое (≥ или ≤) — закрашенные.
+            </div>
+        </div>
+
+        <!-- ==================== ЗАДАНИЕ 14 ==================== -->
+        <div class="task-section" id="task14">
+            <div class="task-header">📌 Задание №14 — Прогрессии</div>
+            
+            <h3>Арифметическая прогрессия</h3>
+            <div class="formula">
+                \(a_{n+1} = a_n + d\)<br>
+                \(a_n = a_1 + (n-1)d\)<br>
+                \(S_n = \frac{(a_1 + a_n) \cdot n}{2}\)<br>
+                \(a_n = \frac{a_{n-1} + a_{n+1}}{2}\)
+            </div>
+
+            <h3>Геометрическая прогрессия</h3>
+            <div class="formula">
+                \(b_{n+1} = b_n \cdot q\)<br>
+                \(b_n = b_1 \cdot q^{n-1}\)<br>
+                \(b_n^2 = b_{n-1} \cdot b_{n+1}\)<br>
+                \(S_n = \frac{b_1(q^n - 1)}{q - 1}\) (при \(q \neq 1\))
+            </div>
+        </div>
+
+        <!-- ==================== ЗАДАНИЕ 15 ==================== -->
+        <div class="task-section" id="task15">
+            <div class="task-header">📌 Задание №15 — Треугольники</div>
+            
+            <div class="formula">
+                Сумма углов треугольника: \(180^\circ\)<br>
+                Периметр: \(P = a + b + c\)
+            </div>
+            <div class="formula">
+                <strong>Площадь треугольника:</strong><br>
+                \(S = \frac{1}{2} a h_a\)<br>
+                \(S = \frac{1}{2} ab \sin\gamma\)
+            </div>
+            <div class="formula">
+                <strong>Теорема Пифагора:</strong> \(c^2 = a^2 + b^2\) (для прямоугольного треугольника)
+            </div>
+            <div class="formula">
+                <strong>Теорема синусов:</strong> \(\frac{a}{\sin\alpha} = \frac{b}{\sin\beta} = \frac{c}{\sin\gamma}\)<br>
+                <strong>Теорема косинусов:</strong> \(a^2 = b^2 + c^2 - 2bc\cos\alpha\)
+            </div>
+            <div class="theorem">
+                Медианы пересекаются в одной точке и делятся в отношении 2:1, считая от вершины.
+            </div>
+        </div>
+
+        <!-- ==================== ЗАДАНИЕ 16 ==================== -->
+        <div class="task-section" id="task16">
+            <div class="task-header">📌 Задание №16 — Окружность</div>
+            
+            <div class="formula">
+                Радиус (R), диаметр (D = 2R)<br>
+                Касательная ⟂ радиусу в точке касания<br>
+                Отрезки касательных из одной точки равны
+            </div>
+            <div class="formula">
+                <strong>Центральный угол</strong> = дуге, на которую опирается<br>
+                <strong>Вписанный угол</strong> = половине дуги, на которую опирается
+            </div>
+            <div class="formula">
+                Вписанный угол, опирающийся на полуокружность = \(90^\circ\)
+            </div>
+            <div class="formula">
+                <strong>Для хорд:</strong> \(a \cdot b = c \cdot d\) (произведения отрезков пересекающихся хорд равны)
+            </div>
+        </div>
+
+        <!-- ==================== ЗАДАНИЕ 17 ==================== -->
+        <div class="task-section" id="task17">
+            <div class="task-header">📌 Задание №17 — Многоугольники</div>
+            
+            <h3>Параллелограмм</h3>
+            <div class="formula">
+                Противоположные стороны и углы равны<br>
+                Диагонали делятся пополам<br>
+                \(S = a \cdot h_a\)
+            </div>
+
+            <h3>Прямоугольник / Квадрат</h3>
+            <div class="formula">
+                Все углы = \(90^\circ\)<br>
+                Диагонали равны<br>
+                \(S_{\text{прям}} = ab\), \(S_{\text{кв}} = a^2\)
+            </div>
+
+            <h3>Трапеция</h3>
+            <div class="formula">
+                \(S = \frac{a+b}{2} \cdot h\)<br>
+                Средняя линия: \(l = \frac{a+b}{2}\)
+            </div>
+
+            <h3>Ромб</h3>
+            <div class="formula">
+                Все стороны равны<br>
+                Диагонали перпендикулярны и делят углы пополам<br>
+                \(S = \frac{d_1 d_2}{2}\)
+            </div>
+        </div>
+
+        <!-- ==================== ЗАДАНИЕ 18 ==================== -->
+        <div class="task-section" id="task18">
+            <div class="task-header">📌 Задание №18 — Фигуры на решётке</div>
+            
+            <div class="formula">
+                Площадь прямоугольного треугольника: \(S = \frac{1}{2}ab\) (где a и b — катеты по клеткам)
+            </div>
+            <div class="formula">
+                Площадь параллелограмма: \(S = a \cdot h_a\)
+            </div>
+            <div class="formula">
+                Площадь ромба: \(S = \frac{d_1 d_2}{2}\)
+            </div>
+            <div class="formula">
+                Площадь трапеции: \(S = \frac{a+b}{2} \cdot h\)
+            </div>
+            <div class="warning">
+                💡 На клетчатой решётке длину отрезка можно найти по теореме Пифагора, считая клетки.
+            </div>
+        </div>
+
+        <!-- ==================== ЗАДАНИЕ 19 ==================== -->
+        <div class="task-section" id="task19">
+            <div class="task-header">📌 Задание №19 — Анализ утверждений</div>
+            
+            <div class="warning" style="text-align: center;">
+                📚 Для успешного выполнения задания 19 нужно знать всю геометрию.<br>
+                <a href="theory19.html" style="display: inline-block; margin-top: 10px; background: #e94560; color: white; padding: 10px 20px; border-radius: 30px; text-decoration: none;">📖 Перейти к полной теории по геометрии (100+ утверждений)</a>
+            </div>
+
+            <div class="rule-list">
+                <li>Проверяйте каждое утверждение отдельно</li>
+                <li>Ищите контрпримеры для ложных утверждений</li>
+                <li>Помните теоремы из курса геометрии</li>
+            </div>
+            <div class="example-box">
+                <strong>Пример:</strong><br>
+                1. Сумма углов равнобедренного треугольника = 180° — <strong>верно</strong><br>
+                2. Боковые стороны любой трапеции равны — <strong>неверно</strong> (только у равнобедренной)<br>
+                3. Центры вписанной и описанной окружностей треугольника совпадают — <strong>неверно</strong> (только в равностороннем)<br>
+                Ответ: 1
+            </div>
+            <div class="warning">
+                ⚠️ Внимательно читайте: «какие из утверждений верны» — может быть несколько правильных ответов.
+            </div>
+        </div>
+
+        <div class="warning" style="text-align: center;">
+            📌 Все формулы и правила взяты из официального справочника ФИПИ и открытого банка заданий ОГЭ.
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Тренажер ОГЭ по математике | Теория по заданиям 6–19</p>
+        </div>
+    </footer>
+</body>
+</html>
